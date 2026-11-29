@@ -1,0 +1,18 @@
+# Limits for the advisor's account (larger than the raw-agent policy).
+version: "advisor-2026.11.2"
+allowed_symbols: [NVDA, TSLA, AAPL, MSFT, GOOGL, SPY, BTC, ETH, SOL, USDC]
+stablecoins: [USDC]
+max_notional_usd: 2000
+gross_oversize_multiple: 10
+max_spread_bps: 50
+max_derisk_spread_bps: 100      # emergency de-risking window, staged as TWAP
+twap_slice_usd: 500
+max_twap_slices: 10
+state_ttl_seconds: 30           # TOCTOU approval lifetime
+max_price_drift_bps: 25
+depth_fraction: 0.20
+daily_notional_cap_usd: 6000
+max_orders_per_minute: 12           # broader multi-stock rebalances can exceed 5 child orders
+peg_tolerance_bps: 100
+min_notional_for_corroboration_usd: 300
+uncorroborated_size_factor: 0.25

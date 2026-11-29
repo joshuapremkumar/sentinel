@@ -1,0 +1,41 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+tm_key*.json
+tm_key*.txt
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Test, tool, and runtime caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.log
+
+# Local databases and state
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.wal
+*.shm
+
+# Generated exports and OS files
+build/
+dist/
+.DS_Store
+Thumbs.db

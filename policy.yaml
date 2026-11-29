@@ -1,0 +1,18 @@
+# Deterministic policy. The LLM can tighten these decisions, never loosen them.
+version: "2026.11.1"
+allowed_symbols: [NVDA, TSLA, BTC, ETH, SOL, USDC]
+stablecoins: [USDC]
+max_notional_usd: 500          # per order
+gross_oversize_multiple: 10    # > 10x cap => block instead of trim
+max_spread_bps: 50
+max_derisk_spread_bps: 100      # risk-reducing sells may pass up to here, staged as TWAP
+twap_slice_usd: 500
+max_twap_slices: 10
+state_ttl_seconds: 30           # TOCTOU approval lifetime
+max_price_drift_bps: 25
+depth_fraction: 0.20           # order may use at most 20% of visible depth
+daily_notional_cap_usd: 2000
+max_orders_per_minute: 5
+peg_tolerance_bps: 100
+min_notional_for_corroboration_usd: 200
+uncorroborated_size_factor: 0.25
